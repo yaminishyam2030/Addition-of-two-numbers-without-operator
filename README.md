@@ -3,7 +3,7 @@ We can add two numbers by using Half Adder
 
 
 C PROGRAM:
-
+```c
 #include<stdio.h>
 int main()
 {
@@ -20,3 +20,4 @@ b=carry;
 printf("sum of two numbers:%d",sum);
 return 0;
 }
+```
